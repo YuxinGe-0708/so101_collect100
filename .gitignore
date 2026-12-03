@@ -1,0 +1,14 @@
+# Local Python environments and generated files
+.env/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.env
+.env.*
+# Runtime output belongs outside the source repository
+/dataset/
+/datasets/
+/videos/
+/calibration/

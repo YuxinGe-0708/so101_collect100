@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-26",
+  "unit_tests_passed": 13,
+  "python_syntax_passed": true,
+  "powershell_syntax_passed": true,
+  "integration": {
+    "source": "synthetic data only",
+    "physical_hardware_used": false,
+    "camera_resolution": [
+      640,
+      480
+    ],
+    "episodes": 2,
+    "total_frames": 200,
+    "two_camera_video_and_parquet_counts_verified": true,
+    "discard_before_save_verified": true,
+    "empty_dataset_resume_verified": true,
+    "saved_dataset_resume_verified": true,
+    "v21_to_v30_conversion_verified": true,
+    "current_a100_training_environment_read_both_images": true,
+    "server_evidence": "/home/gyx/cube2box-train/eval/so101_collect100_codeqa_20261126/synthetic_test05/integration_result.json"
+  },
+  "hardware_calibration_and_real_camera_fps": "To be performed on the user's connected SO-ARM101; not claimed as already verified.",
+  "windows_installation": {
+    "verified": true,
+    "repair_date": "2026-11-26",
+    "python": "3.10.18",
+    "av": "15.1.0",
+    "torch": "2.7.1+cpu",
+    "numpy": "1.26.4",
+    "datasets": "3.6.0",
+    "dependencies_imported": true,
+    "h264_encode_decode_verified": true,
+    "physical_devices_opened": false,
+    "local_log": "D:/so101_collect100/install_repair.log"
+  },
+  "task_success_labels": "Human confirms completion using S; structural checks do not infer task success.",
+  "configured_cameras": {
+    "front_external": 2,
+    "arm": 1,
+    "builtin_camera_0_opened": false,
+    "actual_snapshot_capture_passed": true
+  },
+  "serial_error_handling": {
+    "cleanup_always_closes_local_handle": true,
+    "original_error_preserved": true,
+    "host_ports_status_probe": {
+      "COM22": "passed",
+      "COM8": "passed",
+      "motor_commands_sent": 0
+    },
+    "physical_calibration_completed": false,
+    "original_disconnect_cause": "not established; manual retry required"
+  },
+  "paired_camera_runtime": {
+    "single_camera_snapshots_passed": true,
+    "simultaneous_streams_on_current_shared_usb_hub": false,
+    "preview_now_requires_simultaneous_streams": true,
+    "builtin_camera_opened": false,
+    "user_usb_reconnection_required": true,
+    "cause_not_fully_isolated": "Both camera device paths share USBROOT(0)#USB(4); both work individually but not concurrently."
+  },
+  "current_collection_profile": {
+    "dataset_fps": 20,
+    "camera_capture_fps": 30,
+    "preview_fps": 5,
+    "fresh_camera_cache_age_limit_ms": 150,
+    "temporary_png_compression": "lossless level 1",
+    "recording_format_check": "RECORDING20_VERIFICATION.json",
+    "real_robot_runtime_fps": "Requires reopening existing collector; no live process was stopped.",
+    "previous_dataset_preserved": true
+  }
+}

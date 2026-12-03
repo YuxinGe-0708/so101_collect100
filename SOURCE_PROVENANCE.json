@@ -1,0 +1,17 @@
+{
+  "vendor_version": "0.3.4",
+  "source": "User supplied SO-ARM101 archive, nested lerobot.zip",
+  "nested_archive_sha256": "9e881f28fce5a9f20f80c69bbffa19202fd6db695bb4ad71fb3a6fdd33c13d2b",
+  "included_files": 395,
+  "server_checked": {
+    "lerobot": "0.6.2",
+    "torch": "2.11.0+cu128",
+    "dataset_source_format": "v2.1",
+    "conversion_before_training": "v3.0"
+  },
+  "packaged_vendor_files": 236,
+  "local_vendor_changes": [
+    "OpenCV camera receive timestamp and nonblocking fresh-frame access",
+    "Lossless PNG compression level 1 for intermediate recording frames"
+  ]
+}

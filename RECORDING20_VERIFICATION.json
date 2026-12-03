@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "dataset_fps": 20,
+  "camera_capture_fps": 30,
+  "frames_per_camera": 60,
+  "video_duration_s": 3.0,
+  "resolution": [
+    640,
+    480
+  ],
+  "physical_devices_opened": false,
+  "parquet_frames": 60,
+  "videos": {
+    "observation.images.base_0_rgb": {
+      "frames": 60,
+      "bytes": 150164
+    },
+    "observation.images.left_wrist_0_rgb": {
+      "frames": 60,
+      "bytes": 150164
+    }
+  }
+}
